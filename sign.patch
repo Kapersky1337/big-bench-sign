@@ -1,0 +1,23 @@
+--- a/bigbench/api/task_metrics.py
++++ b/bigbench/api/task_metrics.py
+@@ -479,3 +479,3 @@
+ 
+-    calculated_relative_error = abs(fvalue - ftarget) / (ftarget if ftarget != 0 else 1)
++    calculated_relative_error = abs(fvalue - ftarget) / (abs(ftarget) if ftarget != 0 else 1)
+     return calculated_relative_error <= rel_error
+--- a/bigbench/api/test_task_metrics.py
++++ b/bigbench/api/test_task_metrics.py
+@@ -294,4 +294,4 @@
+         (["-100"], "i am not a number"),  # Bad
+-        (["0"], "-10"),  # Good
+-        (["0"], "10"),  # Good
++        (["0"], "-0.1"),  # Good
++        (["0"], "0.1"),  # Good
+         (["0"], "0"),  # Good
+@@ -301,2 +301,6 @@
+     ]
++    for index, (target, response) in enumerate(test_data):
++        assert metrics.check_if_numeric_value_is_within_relative_error(
++            response, target, 0.1
++        ) == (index % 6 < 3)
+     targets, responses = zip(*test_data)

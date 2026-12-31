@@ -1,0 +1,16 @@
+Upstream test. Passed 9/18 as expected, but four comments disagree.
+Disagreements on lines 292, 293, 295, 296
+After sign correction, 7 of the original 18 pairs qualify.
+Current scorer accepts 100 for -100, rejects -100 for 100.
+As distributed
+Subtask | rows | negative | zero | 1e100 old | 1e100 fixed | 0 old | 0 fixed
+unit_addition_general | 3000 | 762 | 22 | 762 | 0 | 784 | 22
+unit_addition_same | 3000 | 722 | 39 | 722 | 0 | 761 | 39
+unit_conversion_with_relative_error | 3000 | 0 | 72 | 0 | 0 | 72 | 72
+All | 9000 | 1484 | 133 | 1484 | 0 | 1617 | 133
+After exact deduplication
+Subtask | rows | negative | zero | 1e100 old | 1e100 fixed | 0 old | 0 fixed
+unit_addition_general | 2998 | 762 | 22 | 762 | 0 | 784 | 22
+unit_addition_same | 2999 | 722 | 39 | 722 | 0 | 761 | 39
+unit_conversion_with_relative_error | 2939 | 0 | 66 | 0 | 0 | 66 | 66
+All | 8936 | 1484 | 127 | 1484 | 0 | 1611 | 127
