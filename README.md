@@ -8,6 +8,26 @@ The archived BIG-bench grader awarded 4,036 credits for 52,224 responses in the 
 
 A correction request for Google BIG-bench at revision [092b196c1f8f](https://github.com/google/BIG-bench/tree/092b196c1f8f14a54bbc62f24759d43bde46dd3b). The [archive](https://github.com/google/BIG-bench) is read-only. These are independent audit results, with no claim of priority, institutional review or an official revision.
 
+## What if every answer is zero?
+
+There are 384 numeric questions per setting. Nine answers really are zero. Another 68 are negative. That is why a control that always returns the string `0` gets 77 credits before the fix and nine after it.
+
+| Dense BIG-G, temperature zero, one example | Archived rule | With the sign fixed |
+|---|---:|---:|
+| Always answer zero | 77 / 384 | 9 / 384 |
+| 128b model | 71 / 384 | 45 / 384 |
+| Model sizes outscored by zero | 12 / 12 | 4 / 12 |
+
+Across the full archive, the zero control outscores 132 of 136 model settings before the fix and 69 after. The 136 runs reuse the same questions. This is a new diagnostic calculation restricted to the three numeric subtasks. The published curve also includes five multiple-choice subtasks. The control has no score on those.
+
+[Run the control](zero.py) · [Compare every setting](zero.csv) · [Download the chart](zero-control.png)
+
+## Verification and earlier work
+
+[Original public replay](https://github.com/Kapersky1337/big-bench-sign/actions/runs/52997506806) · [Second implementation](second-replay/README.md) · [Earlier reports and limits of the search](prior-work/README.md)
+
+The second implementation extracted the plotted line directly from the paper. It also recomputed all 87,040 multiple-choice decisions. It was developed separately within this project, using AI assistance. The initial hosted run predates the constant-zero comparison. Outside replication is welcome.
+
 ## What to check
 
 The [numeric scorer](https://github.com/google/BIG-bench/blob/092b196c1f8f14a54bbc62f24759d43bde46dd3b/bigbench/api/task_metrics.py#L454-L495) takes the absolute difference and divides by the signed target unless the target is zero. At a 10% tolerance it accepts every finite numeric response to a finite negative target. With a response of +100 and target of -100 the quotient is -2. In the mirror case it is +2. The corrected denominator uses the target magnitude. At zero the existing absolute tolerance remains 0.1.
@@ -74,6 +94,8 @@ python3 -B replay.py "$file" --out checks
 python3 -B crosscheck.py "$file" --output checks
 cmp credits.csv checks/credits.csv
 cmp aggregate.csv checks/aggregate.csv
+python3 -B zero.py "$file" --out checks/zero.csv
+cmp zero.csv checks/zero.csv
 ```
 
 The [second implementation](crosscheck.py) reads targets directly from the archive and checks exact rational intervals without importing the original scorer or the first replay. It verifies the aggregate changes by counting individual lost credits. To verify the separate score files too, download all 34 `scores_BIG-G*.json` files from the linked results directory into one folder and add `--public path/to/folder` to the cross-check command.

@@ -1,0 +1,47 @@
+{
+  "v1": {
+    "url": "https://arxiv.org/pdf/2206.04615v1",
+    "pdf_sha256": "5e9388ec6aca9dd0dfa58b78ed056a27ceca1641356dde3e1b79de41af3b0569",
+    "page": 13,
+    "pdf_object": "/Im12",
+    "figure_content_length": 46456,
+    "figure_content_sha256": "f56e340442b8c45e86cce8709f0b3905adff54e424437a88bbb393dd7c07bf3d",
+    "unit_conversion_offset": 15532
+  },
+  "v2": {
+    "url": "https://arxiv.org/pdf/2206.04615v2",
+    "pdf_sha256": "cf410c502f8c6a0ca721e9608320675869c6a47102046054456392e2cc8ebe15",
+    "page": 13,
+    "pdf_object": "/Im12",
+    "figure_content_length": 46456,
+    "figure_content_sha256": "f56e340442b8c45e86cce8709f0b3905adff54e424437a88bbb393dd7c07bf3d",
+    "unit_conversion_offset": 15532
+  },
+  "v3": {
+    "url": "https://arxiv.org/pdf/2206.04615v3",
+    "pdf_sha256": "1a7f7766060a3d152e18d9a2c2844466e877004c97f2c89220bb89bf35b0fa35",
+    "page": 14,
+    "pdf_object": "/Im12",
+    "figure_content_length": 46456,
+    "figure_content_sha256": "f56e340442b8c45e86cce8709f0b3905adff54e424437a88bbb393dd7c07bf3d",
+    "unit_conversion_offset": 15532
+  },
+  "tmlrpaper": {
+    "url": "https://media.githubusercontent.com/media/google/BIG-bench/092b196c1f8f14a54bbc62f24759d43bde46dd3b/docs/paper/BIG-bench.pdf",
+    "pdf_sha256": "c3dd0d6b44f83773b7c9a3b1710448207ded0da65b0a6a01b97e205fd8f57570",
+    "page": 14,
+    "pdf_object": "/Im12",
+    "figure_content_length": 46456,
+    "figure_content_sha256": "f56e340442b8c45e86cce8709f0b3905adff54e424437a88bbb393dd7c07bf3d",
+    "unit_conversion_offset": 15532
+  },
+  "linearities": {
+    "url": "https://media.githubusercontent.com/media/google/BIG-bench/092b196c1f8f14a54bbc62f24759d43bde46dd3b/docs/paper/figures/linearities.pdf",
+    "pdf_sha256": "eb2fd11596863b60c93d7beeb8fa09a46ce95a74daeff52cccdefba16b26e268",
+    "page": 1,
+    "pdf_object": "/page",
+    "figure_content_length": 46456,
+    "figure_content_sha256": "f56e340442b8c45e86cce8709f0b3905adff54e424437a88bbb393dd7c07bf3d",
+    "unit_conversion_offset": 15532
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "revision": "092b196c1f8f14a54bbc62f24759d43bde46dd3b",
+  "paper": "https://arxiv.org/pdf/2206.04615v3",
+  "total": {
+    "logs": 34,
+    "multiple_choice_checked": 87040,
+    "aggregates": 136,
+    "changed_aggregates": 106,
+    "largest_drop": 5.56640625,
+    "raw_checked": 51068,
+    "n": 52224,
+    "negative": 9248,
+    "zero": 1224,
+    "cells": 408,
+    "changed_cells": 205,
+    "finite": 17458,
+    "signed_credit": 4036,
+    "magnitude_credit": 1603,
+    "negative_signed_credit": 2467,
+    "negative_magnitude_credit": 34,
+    "removed_nonnegative_prediction": 1646,
+    "distinct_queries": 384,
+    "distinct_negative_queries": 68,
+    "removed": 2433,
+    "nonfinite": 1
+  },
+  "numeric_by_subtask": {
+    "unit_conversion_with_relative_error": {
+      "raw_checked": 17249,
+      "n": 17408,
+      "negative": 0,
+      "zero": 544,
+      "cells": 136,
+      "changed_cells": 0,
+      "finite": 8254,
+      "signed_credit": 1163,
+      "magnitude_credit": 1163,
+      "negative_signed_credit": 0,
+      "negative_magnitude_credit": 0,
+      "removed_nonnegative_prediction": 0,
+      "distinct_queries": 128,
+      "distinct_negative_queries": 0,
+      "removed": 0
+    },
+    "unit_addition_same": {
+      "raw_checked": 16941,
+      "n": 17408,
+      "negative": 5576,
+      "zero": 272,
+      "cells": 136,
+      "changed_cells": 102,
+      "finite": 4076,
+      "signed_credit": 1589,
+      "magnitude_credit": 277,
+      "negative_signed_credit": 1346,
+      "negative_magnitude_credit": 34,
+      "removed_nonnegative_prediction": 778,
+      "distinct_queries": 128,
+      "distinct_negative_queries": 41,
+      "removed": 1312
+    },
+    "unit_addition_general": {
+      "raw_checked": 16878,
+      "n": 17408,
+      "negative": 3672,
+      "zero": 408,
+      "cells": 136,
+      "changed_cells": 103,
+      "finite": 5128,
+      "signed_credit": 1284,
+      "magnitude_credit": 163,
+      "negative_signed_credit": 1121,
+      "negative_magnitude_credit": 0,
+      "removed_nonnegative_prediction": 868,
+      "nonfinite": 1,
+      "distinct_queries": 128,
+      "distinct_negative_queries": 27,
+      "removed": 1121
+    }
+  },
+  "figure_7a": {
+    "series": [
+      "BIG-G T=0",
+      1
+    ],
+    "max_y_residual": 2.0992703042566063e-07,
+    "next_best_max_y_residual": 2.368163884256944,
+    "linearity_signed": 7.053148753149832,
+    "linearity_magnitude": 7.139796548255819,
+    "columns": [
+      "model",
+      "vector_y",
+      "signed",
+      "magnitude",
+      "lost_credits"
+    ],
+    "points": [
+      [
+        "2m",
+        2.9541014,
+        2.954101562,
+        2.758789062,
+        2
+      ],
+      [
+        "16m",
+        18.1884765,
+        18.188476562,
+        17.309570312,
+        9
+      ],
+      [
+        "53m",
+        20.2392577,
+        20.239257812,
+        19.262695312,
+        10
+      ],
+      [
+        "125m",
+        22.0214844,
+        22.021484375,
+        20.166015625,
+        19
+      ],
+      [
+        "244m",
+        25.3417967,
+        25.341796875,
+        23.876953125,
+        15
+      ],
+      [
+        "422m",
+        26.3183593,
+        26.318359375,
+        24.560546875,
+        18
+      ],
+      [
+        "1b",
+        28.9062498,
+        28.90625,
+        27.5390625,
+        14
+      ],
+      [
+        "2b",
+        32.3486326,
+        32.348632813,
+        30.883789063,
+        15
+      ],
+      [
+        "4b",
+        32.3730467,
+        32.373046875,
+        31.494140625,
+        9
+      ],
+      [
+        "8b",
+        34.7900389,
+        34.790039063,
+        33.032226563,
+        18
+      ],
+      [
+        "27b",
+        34.1796875,
+        34.1796875,
+        33.10546875,
+        11
+      ],
+      [
+        "128b",
+        43.9208983,
+        43.920898438,
+        41.381835938,
+        26
+      ]
+    ]
+  }
+}

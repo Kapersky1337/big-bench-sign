@@ -1,0 +1,15 @@
+scope	query	count	incomplete_results	sample_ids
+issues	"repo:google/BIG-bench ""relative error"" in:title,body,comments"	7	False	819,478,459,473,476,275,372
+issues	"repo:google/BIG-bench ""negative"" in:title,body,comments"	51	False	802,801,739,1013,1003,1002,998,1001,999,997,995,839,778,709,773,681,685,615,579,578,231,194,564,420,357,166,385,368,370,428,398,233,281,287,126
+issues	"repo:google/BIG-bench ""unit conversion"" in:title,body,comments"	5	False	372,531,356,355,275
+issues	"repo:google/BIG-bench ""denominator"" in:title,body,comments"	0	False	""
+issues	"""check_if_numeric_value_is_within_relative_error"""	2	False	819,476
+issues	"""numeric_match_with_0_1_relative_error"""	3	False	473,459,372
+issues	"""calculated_relative_error"" ""ftarget"""	0	False	""
+issues	"""BIG-bench"" ""negative targets"" ""relative error"""	0	False	""
+commits	"""check_if_numeric_value_is_within_relative_error"""	3	True	6ba9fcad,6ba9fcad,6ba9fcad
+commits	"""numeric_match_with_0_1_relative_error"""	18	True	048c2b90,048c2b90,048c2b90,edff5b97,edff5b97,edff5b97,6ba9fcad,6ba9fcad,6ba9fcad,92ee6d94,92ee6d94,92ee6d94,7d98660a,7d98660a,d49c1e33,7d98660a,d49c1e33,d49c1e33
+commits	"""BIG-bench"" ""negative targets"""	0	False	""
+commits	"""BIG-bench"" ""signed denominator"""	0	True	""
+commits	"""BIG-bench"" ""unit conversion"" ""scoring"""	1	False	fadaeb7e
+commits	"""BIG-bench"" ""relative error"" ""negative"""		unavailable	""

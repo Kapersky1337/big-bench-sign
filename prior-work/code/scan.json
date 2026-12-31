@@ -1,0 +1,82 @@
+{
+  "searched_utc": "2026-12-31",
+  "repository": "google/BIG-bench",
+  "path": "bigbench/api/task_metrics.py",
+  "thread_created_utc": [
+    "2021-01-20",
+    "2025-12-29"
+  ],
+  "threads": 1010,
+  "issues": 151,
+  "pull_requests": 859,
+  "pr372_live_comments": 108,
+  "event_created_utc": [
+    "2021-01-26",
+    "2025-05-17"
+  ],
+  "event_rows_with_body_or_title": 9098,
+  "events": {
+    "CommitCommentEvent": 26,
+    "IssueCommentEvent": 5330,
+    "IssuesEvent": 215,
+    "PullRequestEvent": 1555,
+    "PullRequestReviewCommentEvent": 808,
+    "PullRequestReviewEvent": 1164
+  },
+  "additional_thread_numbers_in_events": [
+    667,
+    939,
+    1011
+  ],
+  "upstream_term_pattern_ignore_case": "negative|denominator|abs[(]|ftarget|relative[ _-]?error|numeric[ _-]?(match|metric|relative)|unit[ _-]?conver|signed (number|value|target)|absolute (value|error)|[-]111|[-]89|9/18|task_metrics[.]py",
+  "targeted_thread_numbers": [
+    275,
+    355,
+    356,
+    372,
+    459,
+    473,
+    476,
+    478,
+    531,
+    789,
+    819
+  ],
+  "file_commit_dates_utc": [
+    "2021-01-15",
+    "2022-05-25"
+  ],
+  "fork_created_utc": [
+    "2021-01-26",
+    "2026-12-26"
+  ],
+  "matched_fork_events": 15,
+  "variant_key": "SHA-256 of helper text with whitespace removed",
+  "commits": {
+    "total": 89,
+    "status": {
+      "absent": 47,
+      "signed": 42
+    },
+    "helper_variants": {
+      "5ea976ff1b63e05203a1fe30ebdf43ef87a20fa2982ad5369e175806d2f646d3": 37,
+      "a46da3c1298d15221fb49d695db3a86b11e4c8ab47d6ecf7242816d8c0eed286": 3,
+      "e4d9d37aceba0fa341894e39d58b7f1a0d4982fb03c14ca0b51e87a6122ff9fc": 2
+    },
+    "sorted_manifest_sha256": "9cfaed4007394d6c6543f0db6ab7b2b617ce2195a8468a52b41c6c7eb2a82305"
+  },
+  "forks": {
+    "total": 584,
+    "status": {
+      "404": 9,
+      "absent": 172,
+      "signed": 403
+    },
+    "helper_variants": {
+      "5ea976ff1b63e05203a1fe30ebdf43ef87a20fa2982ad5369e175806d2f646d3": 73,
+      "a46da3c1298d15221fb49d695db3a86b11e4c8ab47d6ecf7242816d8c0eed286": 2,
+      "e4d9d37aceba0fa341894e39d58b7f1a0d4982fb03c14ca0b51e87a6122ff9fc": 328
+    },
+    "sorted_manifest_sha256": "7f6c58f7b690cf9e594b055f5c28f18b278ad74d44a9362826aa9e9d8751e5de"
+  }
+}
